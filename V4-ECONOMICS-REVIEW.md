@@ -1,0 +1,1 @@
+Added three-language illustrative scenario calculator. JS syntax and two arithmetic cases checked. Empirical data and external links not independently verified; browser testing pending. Not a final release.
