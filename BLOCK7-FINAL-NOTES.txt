@@ -1,0 +1,2 @@
+Updated video catalog and reciprocal navigation. Existing media retained. External availability, captions and full video content not verified. JS syntax: 43 scripts; errors: []. Static missing links: [].
+Chromium launched but both HTTP localhost and file navigation returned ERR_BLOCKED_BY_ADMINISTRATOR. Interactive tests not completed.

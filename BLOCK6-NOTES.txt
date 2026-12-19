@@ -1,0 +1,1 @@
+Added trilingual legal concepts workshop and link from international-law-lab.html. JS syntax checked. External links and browser behavior not verified. Educational overview, not legal advice.

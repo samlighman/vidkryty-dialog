@@ -1,0 +1,1 @@
+Added scientific-foundations.html and homepage entry. Four bibliographic DOI references, not checked online in this run. JavaScript syntax checked on changed pages. Browser not tested. Existing files retained.
