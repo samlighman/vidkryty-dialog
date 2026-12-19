@@ -1,0 +1,1 @@
+2026-12-19: verified OHCHR November report and rounded RDNA4/5 needs using official press releases. Added three language tables. Other RDNA metrics and other chronology entries not fully verified. No browser test.

@@ -1,0 +1,2 @@
+# 9.2.5 Structural chronology audit
+171 input files; ZIP integrity passed. 55 records per language. Date/year/category alignment checked. Removed inactive legacy RDNA table from template and its unused script, including malformed PDF URL; original retained in prior archive. Existing visible summary retained without new external verification. Node syntax check passed. No browser or full external source audit performed.

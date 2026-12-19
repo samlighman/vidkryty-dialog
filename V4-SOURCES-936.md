@@ -1,0 +1,1 @@
+Metadata checked against retrieved records for S032, S033, S035, S041, S043, S044, S045. S037 and S039 remain unchecked. Full text, DOI redirects and claim verification not tested. S044 uses publisher citation year. S045 JSTOR also lists John Czaplicka.

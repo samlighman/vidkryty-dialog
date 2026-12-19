@@ -1,0 +1,2 @@
+# 9.1.1 — partial scientific audit
+Reviewed identity-state-v4.html, authoritarianism-v4.html and cognitive-lab.html. Existing limitations retained. Burger (2009) abstract verified at https://pubmed.ncbi.nlm.nih.gov/19209958/; added trilingual clarification of partial replication and sample. Other references and claims not independently verified in this pass. No browser or translation specialist review.

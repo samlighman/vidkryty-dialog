@@ -1,0 +1,2 @@
+# V4 history audit 9.2 — partial
+Restored Russian and English article containers (55 entries each, 165 total). No chronology entries removed. UN official register checked for ES-11/1–5 dates and Ukrainian vote counts; register links added to matching entries in all languages. RDNA comparison temporarily inert pending source verification; original markup retained in template. Other historical claims, translations and browser behavior not independently verified.

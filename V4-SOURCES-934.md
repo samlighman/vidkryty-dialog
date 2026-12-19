@@ -1,0 +1,2 @@
+# Bibliography audit 9.3.4
+S031 and S042: DOI, author, title, year, journal, volume, issue and pages checked against PubMed records https://pubmed.ncbi.nlm.nih.gov/2270237/ and https://pubmed.ncbi.nlm.nih.gov/15661671/. Metadata only; full-text claim verification and DOI redirect testing remain pending. Existing metadata retained. HTML and JSON updated; Node syntax checked. Browser testing not performed.
