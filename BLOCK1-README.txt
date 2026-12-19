@@ -1,0 +1,2 @@
+Block 1: removed visible local text-slide players; preserved transcripts, existing URLs and media files for rollback. External media unchanged. Browser testing pending.
+Changed: cognitive-visual-lab.html, collective-memory.html, conformity.html, digital-evidence-lab.html, humanitarian-145.html, index.html, international-law-lab.html, moral-disengagement.html, motivated-reasoning.html, video-lesson-13.html, video-lesson-132.html, video-verification.html, war-context-141.html
