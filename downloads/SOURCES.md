@@ -1,10 +1,23 @@
-# Джерела до матеріалу 2: від козацької держави до незалежності
+# Пакет №03 — джерела та методологія
 
-1. Encyclopedia of Ukraine, “Hetman state”: https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5C%5CH%5C%5CE%5C%5CHetmanstate
-2. Serhii Plokhy, The Origins of the Slavic Nations, Cambridge University Press, chapter “Ruthenia, Little Russia, Ukraine”: https://www.cambridge.org/core/books/abs/origins-of-the-slavic-nations/ruthenia-little-russia-ukraine/9B74D6AE8C092F4C72053FD97299B0A4
-3. Viktor Horobets, The Russian Empire and the Early Modern Ukrainian State: Liquidation of the Hetmanate's Autonomy as a Historical Fact and Historiographical Image (Institute of History of Ukraine, NASU, 2024): https://resource.history.org.ua/book/en/0018330
-4. Encyclopedia of Ukraine, “History of Ukraine” (for the 1917–1921 period): https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CHI%5CHistoryofUkraine.htm
-5. Yuri Shapoval, “The Holodomor: A Prologue to Repressions and Terror in Soviet Ukraine,” Harvard Ukrainian Studies: https://husj.harvard.edu/articles/the-holodomor-a-prologue-to-repressions-and-terror-in-soviet-ukraine
-6. Rudnytskyi et al., “The 1921–1923 Famine and the Holodomor of 1932–1933 in Ukraine: Common and Distinctive Features,” Nationalities Papers, Cambridge University Press (2020): https://www.cambridge.org/core/journals/nationalities-papers/article/abs/19211923-famine-and-the-holodomor-of-19321933-in-ukraine-common-and-distinctive-features/FF55ABB2A8E9106DCE3386FA7031AD7A
+## Наукові праці
 
-Editorial note: the 1654 arrangements are described cautiously because historians debate their legal and political interpretation. The page distinguishes the documented famine and state policies from the distinct question of legal classification as genocide. For the 1991 referendum, add the Central Election Commission's official archived results when integrating this section into the live site.
+1. Hirst, W., Yamashiro, J. K., & Coman, A. (2018). *Collective Memory from a Psychological Perspective*. Trends in Cognitive Sciences, 22(5), 438–451. https://doi.org/10.1016/j.tics.2018.02.010
+2. Roediger, H. L. III (2021). *Three Facets of Collective Memory*. American Psychologist, 76(9), 1388–1400. https://doi.org/10.1037/amp0000938
+3. Maswood, R., & Rajaram, S. (2019; first published online 2018). *Social Transmission of False Memory in Small Groups and Large Networks*. Topics in Cognitive Science, 11(4), 687–709. https://doi.org/10.1111/tops.12348
+4. Yamashiro, J. K., & Roediger, H. L. III (2021; published online 2020). *Biased collective memories and historical overclaiming: An availability heuristic account*. Memory & Cognition, 49, 311–322. https://doi.org/10.3758/s13421-020-01090-w
+5. Kemp, P. L., Goldman, A. C., & Wahlheim, C. N. (2024). *On the role of memory in misinformation corrections: Repeated exposure, correction durability, and source credibility*. Current Opinion in Psychology, 56, 101783. https://doi.org/10.1016/j.copsyc.2023.101783
+6. van Drie, J., & van Boxtel, C. (2008). *Historical Reasoning: Towards a Framework for Analyzing Students’ Reasoning about the Past*. Educational Psychology Review, 20, 87–110. https://doi.org/10.1007/s10648-007-9056-1
+
+## Освітній ресурс
+
+7. Digital Inquiry Group (formerly Stanford History Education Group). *Reading Like a Historian*. https://sheg.stanford.edu/history-lessons
+
+## Як використовувати ці джерела
+
+- Праці про колективну пам’ять описують психологічні механізми формування й передавання спільних уявлень про минуле. Вони не доводять автоматично конкретних історичних тверджень.
+- Дослідження соціального поширення хибних спогадів стосуються механізмів пам’яті та комунікації; їх не слід безпосередньо переносити на кожне суспільство чи політичну ситуацію.
+- Статті про історичне міркування дають педагогічну рамку для роботи з джерелами, контекстом та аргументацією.
+- Наведені публікації — стартова бібліографія, а не вичерпний огляд. Перед цитуванням у нових матеріалах перевіряйте повний текст, методологію та межі висновків.
+
+Дата підготовки пакета: 19 грудня 2026 року.
