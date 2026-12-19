@@ -1,0 +1,1 @@
+Trilingual educational module; seven sections, concept diagram and hypothetical exercise. References carried over from existing project, not independently verified. Browser and translation review pending. No new media.

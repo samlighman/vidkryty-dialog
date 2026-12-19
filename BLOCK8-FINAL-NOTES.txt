@@ -1,0 +1,6 @@
+HTML pages: 42
+Shared navigation added: 41
+JS scripts checked: 43
+Static errors: []
+Browser: file and localhost blocked by administrator; visual and performance tests pending.
+No content or media removed.

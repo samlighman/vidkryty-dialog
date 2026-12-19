@@ -1,0 +1,1 @@
+Seven fictional exercises, three languages. No political profiling or score. Browser and translation review pending.

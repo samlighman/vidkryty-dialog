@@ -1,0 +1,1 @@
+New trilingual module; fictional exercise; existing content retained. No new media. Bibliography and browser behavior not independently verified.

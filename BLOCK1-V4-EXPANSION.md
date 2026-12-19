@@ -1,0 +1,1 @@
+Expanded identity-state-v4.html with five expandable reading sections in each language. Existing bibliography retained; external sources and translations not independently verified. Inline JS syntax checked. Browser testing pending. No new media.

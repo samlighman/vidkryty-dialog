@@ -1,0 +1,1 @@
+Partial chronology audit. 55 entries per language; matching dates, categories and URLs; no exact duplicate keys. ICJ March 2022 link replaced with contemporary official summary. 2026 records marked pending source re-verification. Search added. No full source or translation audit, no browser test.

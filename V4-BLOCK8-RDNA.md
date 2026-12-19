@@ -1,0 +1,1 @@
+RDNA comparison: rounded figures from World Bank RDNA5 comparative summary, page 7. Added trilingual interactive bars and accessible table. All 55 records retained; no civilian casualty figures newly verified. Browser and full source audit pending.

@@ -1,0 +1,1 @@
+New trilingual module; fictional exercise; static diagram; no new media. JS syntax checked; bibliography and browser behavior not independently verified.
