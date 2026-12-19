@@ -74,7 +74,7 @@ footer{max-width:920px;margin:auto;padding:0 18px 36px;color:var(--muted);font-s
 <p>Мета критичного мислення — не замінити одну догму іншою, а зробити висновки точнішими й відкритими до перевірки.</p>
 </div></section>
 </main>
-<footer>«Відкритий діалог» · Освітній матеріал. Не є вичерпним оглядом історіографії. Див. <a href="downloads/SOURCES.md">список джерел</a>.</footer>
+<footer>«Відкритий діалог» · Освітній матеріал. Не є вичерпним оглядом історіографії. Див. <a href="downloads/history-myths-3-SOURCES.md">список джерел</a>.</footer>
 <script>
 const translations = {
 uk: {
@@ -122,7 +122,7 @@ function setLang(lang){
  const t=translations[lang]; document.documentElement.lang=lang;
  document.getElementById('heroTitle').textContent=t.title;
  document.getElementById('heroLead').textContent=t.lead;
- t.heads.forEach((h,i)=>document.getElementById('s'+(i+1)+'t').textContent=h);
+ t.heads.forEach((h,i)=>document.getElementById(i===5?'qt':'s'+(i+1)+'t').textContent=h);
  if(lang==='uk'){
   document.getElementById('s1').innerHTML=ukBlocks[0]; document.getElementById('s2').innerHTML=ukBlocks[1];
   document.getElementById('s3').innerHTML=ukBlocks[2]; document.getElementById('s4').innerHTML=ukBlocks[3];
