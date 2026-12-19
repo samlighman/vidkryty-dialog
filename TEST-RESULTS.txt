@@ -1,0 +1,15 @@
+HTML: 25
+Inline scripts: 26
+Static local references: 91
+Fallback catalogue entries: 24
+Errors: 0
+documents-en.mp4 192.046440 s
+documents-ru.mp4 192.046440 s
+documents-uk.mp4 192.046440 s
+sources-en.mp4 40.023220 s
+sources-ru.mp4 40.023220 s
+sources-uk.mp4 40.023220 s
+verify-en.mp4 120.046440 s
+verify-ru.mp4 120.046440 s
+verify-uk.mp4 120.046440 s
+Browser: Chromium file navigation timed out; interactive behavior unverified. Repository download failed; original early files not recovered. External sources not verified. Ukrainian narration incomplete. Documentary footage and expanded research modules not completed.
