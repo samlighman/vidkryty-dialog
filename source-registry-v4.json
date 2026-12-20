@@ -1681,45 +1681,6 @@
     "claim_verification": "not_checked"
   },
   {
-    "id": "S109",
-    "url": "https://www.ted.com/talks/joseph_isaac_why_people_fall_for_misinformation",
-    "host": "www.ted.com",
-    "files": [
-      "video-library-06.html"
-    ],
-    "status": "not_checked_this_pass",
-    "type": "media",
-    "classification_basis": "URL pattern and local context; provisional",
-    "availability": "not_checked",
-    "claim_verification": "not_checked"
-  },
-  {
-    "id": "S110",
-    "url": "https://www.ted.com/talks/sinan_aral_how_we_can_protect_truth_in_the_age_of_misinformation",
-    "host": "www.ted.com",
-    "files": [
-      "video-library-06.html"
-    ],
-    "status": "not_checked_this_pass",
-    "type": "media",
-    "classification_basis": "URL pattern and local context; provisional",
-    "availability": "not_checked",
-    "claim_verification": "not_checked"
-  },
-  {
-    "id": "S111",
-    "url": "https://www.ted.com/talks/supasorn_suwajanakorn_fake_videos_of_real_people_and_how_to_spot_them",
-    "host": "www.ted.com",
-    "files": [
-      "video-library-06.html"
-    ],
-    "status": "not_checked_this_pass",
-    "type": "media",
-    "classification_basis": "URL pattern and local context; provisional",
-    "availability": "not_checked",
-    "claim_verification": "not_checked"
-  },
-  {
     "id": "S112",
     "url": "https://www.ukrainer.net/",
     "host": "www.ukrainer.net",
@@ -1853,37 +1814,11 @@
     "claim_verification": "not_checked"
   },
   {
-    "id": "S122",
-    "url": "https://www.youtube-nocookie.com/embed/",
-    "host": "www.youtube-nocookie.com",
-    "files": [
-      "video-library-06.html"
-    ],
-    "status": "template",
-    "type": "template",
-    "classification_basis": "URL pattern and local context; provisional",
-    "availability": "not_checked",
-    "claim_verification": "not_checked"
-  },
-  {
     "id": "S123",
     "url": "https://www.youtube.com/@HistoryWithoutMyths",
     "host": "www.youtube.com",
     "files": [
       "multimedia-05.html"
-    ],
-    "status": "not_checked_this_pass",
-    "type": "media",
-    "classification_basis": "URL pattern and local context; provisional",
-    "availability": "not_checked",
-    "claim_verification": "not_checked"
-  },
-  {
-    "id": "S124",
-    "url": "https://www.youtube.com/watch?v=fYA_5MMzh7Y",
-    "host": "www.youtube.com",
-    "files": [
-      "video-library-06.html"
     ],
     "status": "not_checked_this_pass",
     "type": "media",
