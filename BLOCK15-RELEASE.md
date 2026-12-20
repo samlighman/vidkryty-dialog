@@ -1,0 +1,2 @@
+# Block XV — reconciliation
+17 reconstructed lessons 15.4–15.20, based on available conversation summaries. Not verbatim or complete original lessons. 15.1–15.3 unavailable. Ukrainian body, Russian and English titles only. References not newly verified. Exercises and video outlines are new editorial reconstructions, not original interactive quizzes or videos. Previous files retained except index navigation. No browser test or deployment performed.
