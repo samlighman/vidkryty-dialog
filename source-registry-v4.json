@@ -1013,8 +1013,7 @@
     "url": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
     "host": "tile.openstreetmap.org",
     "files": [
-      "atlas-07.html",
-      "multimedia-05.html"
+      "atlas-07.html"
     ],
     "status": "template",
     "type": "template",
@@ -1340,8 +1339,7 @@
     "url": "https://unpkg.com/leaflet@1.9.4/dist/leaflet.css",
     "host": "unpkg.com",
     "files": [
-      "atlas-07.html",
-      "multimedia-05.html"
+      "atlas-07.html"
     ],
     "status": "not_checked_this_pass",
     "type": "technical",
@@ -1354,8 +1352,7 @@
     "url": "https://unpkg.com/leaflet@1.9.4/dist/leaflet.js",
     "host": "unpkg.com",
     "files": [
-      "atlas-07.html",
-      "multimedia-05.html"
+      "atlas-07.html"
     ],
     "status": "not_checked_this_pass",
     "type": "technical",
@@ -1448,8 +1445,6 @@
     "files": [
       "atlas-07.html",
       "atlas-documents-134.html",
-      "media-story-08.html",
-      "multimedia-05.html",
       "sources-11.html"
     ],
     "status": "not_checked_this_pass",
@@ -1681,19 +1676,6 @@
     "claim_verification": "not_checked"
   },
   {
-    "id": "S112",
-    "url": "https://www.ukrainer.net/",
-    "host": "www.ukrainer.net",
-    "files": [
-      "multimedia-05.html"
-    ],
-    "status": "not_checked_this_pass",
-    "type": "media",
-    "classification_basis": "URL pattern and local context; provisional",
-    "availability": "not_checked",
-    "claim_verification": "not_checked"
-  },
-  {
     "id": "S113",
     "url": "https://www.un.org/depts/dhl/resguide/remergency_table_en.html",
     "host": "www.un.org",
@@ -1814,19 +1796,6 @@
     "claim_verification": "not_checked"
   },
   {
-    "id": "S123",
-    "url": "https://www.youtube.com/@HistoryWithoutMyths",
-    "host": "www.youtube.com",
-    "files": [
-      "multimedia-05.html"
-    ],
-    "status": "not_checked_this_pass",
-    "type": "media",
-    "classification_basis": "URL pattern and local context; provisional",
-    "availability": "not_checked",
-    "claim_verification": "not_checked"
-  },
-  {
     "id": "S125",
     "url": "https://zakon.rada.gov.ua/laws/show/1427-12#Text",
     "host": "zakon.rada.gov.ua",
@@ -1836,8 +1805,6 @@
       "document-library.html",
       "documentary-chronology.html",
       "imperial-identity-v4.html",
-      "media-story-08.html",
-      "multimedia-05.html",
       "sources-11.html"
     ],
     "status": "not_checked_this_pass",
