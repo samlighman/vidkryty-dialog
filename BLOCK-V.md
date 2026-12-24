@@ -2,6 +2,14 @@
 
 24 грудня 2026 року · Науково-освітній рівень II
 
+## Адреси проєкту «Відкритий діалог»
+
+- [Сайт](https://samlightman.github.io/vidkryty-dialog/)
+- [Репозиторій samlighman/vidkryty-dialog](https://github.com/samlighman/vidkryty-dialog)
+- [GitHub Actions](https://github.com/samlighman/vidkryty-dialog/actions)
+
+Якщо версію 6.9 вже встановлено, змінився лише цей файл інструкцій.
+
 ## Як оновити сайт
 
 Це доповнення до наявного сайту. Збережіть структуру папок після розпакування.
